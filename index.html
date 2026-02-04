@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Biodata Bertahap</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <!-- STEP 1 -->
+      <div class="step" id="step1">
+        <h3>Masukkan Nama</h3>
+        <input type="text" id="nama" onkeyup="ketik()" placeholder="Nama" />
+        <button onclick="nextStep(1)">Selanjutnya</button>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step" id="step2">
+        <h3>Masukkan Umur</h3>
+        <input type="number" id="umur" placeholder="Umur" />
+        <button onclick="nextStep(2)">Selanjutnya</button>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step" id="step3">
+        <h3>Masukkan Alamat</h3>
+        <input type="text" id="alamat" placeholder="Alamat" />
+        <button onclick="nextStep(3)">Selanjutnya</button>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="step" id="step4">
+        <h3>Tempat & Tanggal Lahir</h3>
+        <input type="text" id="tempat" placeholder="Tempat Lahir" />
+        <input type="date" id="tgl" />
+        <input type="file" id="foto" accept="image/*" />
+        <button onclick="tampilkanBiodata()">Selesai</button>
+      </div>
+
+      <!-- HASIL -->
+      <div class="step" id="hasil">
+        <h3>🌸 Biodata 🌸</h3>
+        <img id="fotoPreview" />
+        <p id="hasilData"></p>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
